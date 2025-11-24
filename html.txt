@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daytona Timepieces - Rolex Online Shop</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">DAYTONA TIMEPIECES</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#product">Produk</a></li>
+                <li><a href="#promo">Promo</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Keanggunan Abadi di Pergelangan Tangan Anda</h1>
+            <p>Jelajahi koleksi eksklusif **Rolex Daytona** - Simbol Kecepatan dan Presisi.</p>
+            <a href="#product" class="btn primary-btn">Lihat Koleksi</a>
+        </div>
+    </section>
+
+    <section id="product" class="product-section">
+        <h2>Rolex Oyster Perpetual Cosmograph Daytona</h2>
+        <div class="product-detail">
+            <div class="product-image">
+                
+            </div>
+            <div class="product-description">
+                <p class="intro">
+                    **Rolex Daytona** adalah jam tangan legendaris yang lahir dari dunia balap motor. Dikenal karena **presisi kronografnya** dan **keandalan tinggi**.
+                </p>
+
+                <h3>Deskripsi Jam:</h3>
+                <ul>
+                    <li>**Nama Model:** Cosmograph Daytona</li>
+                    <li>**Bentuk:** Kasus (case) berdiameter $\mathbf{40}$mm yang ikonik, dengan **tiga sub-dial** dan **bezel takimeter** yang khas.</li>
+                    <li>**Fitur Utama:** Kronograf presisi, tahan air hingga $\mathbf{100}$ meter, dan $\mathbf{Calibre}$ $\mathbf{4130}$ mekanis self-winding yang luar biasa.</li>
+                    <li>**Estetika:** Desain yang sporty namun mewah, memancarkan aura **kecepatan, kinerja, dan gaya tak tertandingi**.</li>
+                </ul>
+
+                <a href="#" class="btn secondary-btn">Beli Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="promo" class="promo-section">
+        <h2>PROMO SPESIAL: Kenali Keindahan Daytona</h2>
+        <div class="promo-grid">
+            <div class="promo-box">
+                <h3>Bentuk Ikonik Daytona</h3>
+                <p>
+                    Nikmati detail **tiga sub-dial** dan **bezel takimeter** yang menjadi ciri khas Daytona. Bentuk ini dirancang ergonomis, elegan, namun tetap fungsional untuk mengukur kecepatan hingga $\mathbf{400}$ unit per jam.
+                </p>
+            </div>
+            <div class="promo-box">
+                <h3>Penawaran Eksklusif</h3>
+                <p>
+                    Untuk pembelian bulan ini, dapatkan **Gratis Servis Perawatan Tahunan** selama $\mathbf{3}$ tahun pertama dan **Sertifikat Keaslian Berbingkai Eksklusif**. Investasi pada waktu, tanpa kompromi.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Daytona Timepieces. Hak Cipta Dilindungi. | Didukung oleh Rolex.</p>
+    </footer>
+
+</body>
+</html>

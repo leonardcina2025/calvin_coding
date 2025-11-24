@@ -1,0 +1,312 @@
+/* RESET DASAR & FONT */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Palet Warna Minimalis & Elegan */
+    --primary-color: #0A0A0A; /* Hitam Pekat */
+    --secondary-color: #FFFFFF; /* Putih Bersih */
+    --accent-color: #B8860B; /* Aksen Emas Gelap/Kuningan */
+    --text-light: #F0F0F0;
+    --text-dark: #333333;
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: var(--font-body);
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--secondary-color);
+}
+
+/* TYPOGRAPHY */
+h1, h2, h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-color);
+    margin-bottom: 0.5em;
+}
+
+h1 { font-size: 3em; }
+h2 { font-size: 2.2em; text-align: center; margin-bottom: 1.5em; }
+h3 { font-size: 1.5em; }
+
+p {
+    margin-bottom: 1em;
+    font-weight: 300; /* Tipis untuk kesan modern */
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+/* HEADER DAN NAVIGASI */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5em 5%;
+    border-bottom: 1px solid #EAEAEA;
+    background-color: var(--secondary-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.5em;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    font-weight: 400;
+    padding: 5px 10px;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: background-color 0.3s, color 0.3s;
+    margin-top: 15px;
+}
+
+.primary-btn {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: 1px solid var(--primary-color);
+}
+
+.primary-btn:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.secondary-btn {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.secondary-btn:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+/* HERO SECTION */
+.hero {
+    background: var(--primary-color);
+    color: var(--text-light);
+    height: 70vh; /* Tinggi yang cukup untuk tampilan modern */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 5%;
+    /* Atur background image jika ada, contoh: background-image: url('rolex-bg.jpg'); */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content h1 {
+    color: var(--text-light);
+    margin-bottom: 0.2em;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    font-weight: 300;
+    color: #CCCCCC;
+}
+
+/* SECTIONS UMUM */
+section {
+    padding: 60px 5%;
+}
+
+/* PRODUCT SECTION */
+.product-section {
+    background-color: var(--secondary-color);
+}
+
+.product-detail {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.product-image {
+    flex: 1;
+    min-width: 300px; /* Ukuran minimum untuk gambar */
+}
+
+.product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Bayangan halus */
+}
+
+.product-description {
+    flex: 2;
+    padding-top: 10px;
+}
+
+.product-description .intro {
+    font-size: 1.1em;
+    font-weight: 400;
+    margin-bottom: 25px;
+    border-left: 3px solid var(--accent-color);
+    padding-left: 15px;
+}
+
+.product-description ul {
+    list-style: none;
+    padding: 0;
+}
+
+.product-description ul li {
+    margin-bottom: 10px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.product-description ul li::before {
+    content: '•';
+    color: var(--accent-color);
+    font-weight: bold;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+    position: absolute;
+    left: 0;
+}
+
+/* PROMO SECTION */
+.promo-section {
+    background-color: #F8F8F8;
+    text-align: center;
+}
+
+.promo-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.promo-box {
+    flex: 1;
+    padding: 30px;
+    border: 1px solid #EAEAEA;
+    background-color: var(--secondary-color);
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.promo-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.promo-box h3 {
+    color: var(--accent-color);
+    border-bottom: 1px solid #EEEEEE;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    text-align: center;
+    padding: 20px 5%;
+    font-size: 0.9em;
+}
+
+/* RESPONSIVENESS (Untuk Tampilan Ponsel) */
+@media (max-width: 768px) {
+    /* Header */
+    header {
+        flex-direction: column;
+        padding: 1em 5%;
+    }
+
+    nav ul {
+        margin-top: 10px;
+    }
+
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    /* Hero */
+    .hero {
+        height: 60vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2em;
+    }
+
+    /* Product Section */
+    .product-detail {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-image {
+        min-width: 100%;
+        max-width: 400px;
+    }
+
+    /* Promo Section */
+    .promo-grid {
+        flex-direction: column;
+    }
+
+    .promo-box {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 { font-size: 1.8em; }
+    h2 { font-size: 1.8em; }
+
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+}
